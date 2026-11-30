@@ -1,5 +1,6 @@
 {
   "targets": [
+    ["BETAFPV NexRadio 14", "n14-", "bw128x64"],
     ["Fatfish F16", "f16-", "c480x272"],
     ["Flysky EL18", "el18-", "c320x480"],
     ["Flysky NB4+", "nb4p-", "c320x480"],
@@ -37,6 +38,7 @@
     ["Jumper T-Pro S", "tpros-", "bw128x64"],
     ["Jumper T-Pro V2", "tprov2-", "bw128x64"],
     ["RadioMaster Boxer", "boxer-", "bw128x64"],
+    ["RadioMaster GX10", "gx10-", "c320x240"],
     ["RadioMaster GX12", "gx12-", "bw128x64"],
     ["RadioMaster GX15", "gx15-", "c480x320"],
     ["RadioMaster MT12", "mt12-", "bw128x64"],
